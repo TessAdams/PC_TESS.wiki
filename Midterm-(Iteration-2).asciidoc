@@ -1,15 +1,16 @@
+CODE: https://github.com/TessAdams/PC_TESS/tree/master/MidtermArduino2[Arduino] https://github.com/TessAdams/PC_TESS/tree/master/MidtermProcessing2[Processing]
 
-https://www.youtube.com/watch?v=cvexec437oY[Here]
+VIDEO: https://www.youtube.com/watch?v=cvexec437oY[Here]
 
-image::https://ibb.co/fVWjzn[j]
+PHOTOS: image::https://ibb.co/fVWjzn[1]
+ image::https://ibb.co/ga4ts7[2]
+ image::https://ibb.co/in5Ben[3]
+image::https://ibb.co/ihX2kS[4] 
+image::https://ibb.co/cjjF5S[5] 
 
-[Video:](https://www.youtube.com/watch?v=cvexec437oY[Footage])
 
-Photos in Assets folder 
+Touch is a sensation/action crucial to the well being of all individuals yet very much neglected in today's day of age. Spending so much time on computers and smart devices most of us more frequently touch screens, keyboards, mice, etc than the skin of other human beings. While technology aims to augment many of our senses, the sensation of touch is forgotten.
 
-or 
-![](image::https://ibb.co/fVWjzn
-https://ibb.co/ga4ts7
-https://ibb.co/in5Ben
-https://ibb.co/ihX2kS
-https://ibb.co/cjjF5S)
+This interactive project consists of a screen concealed by layers of skin toned fabrics along with a copper covered hand that extends out from the sculpture towards the participants/audience. As the participants/audience interact with the hand, the various lights displayed surrounding the fabric turn off to signify to the participants/audience that their actions are impacting the sculpture. In addition to this, the processing sketch depicting a desolate, skin-like terrain that is playing on the screen transforms into an illuminated realm as the participant/audience interacts with the hand. 
+
+In contrast to the first iteration of this project, this version displays several fundamental changes. Most notably, how the participant/audience interacts with the piece is different as the sensor being used is no longer an FSR but a capacitative touch sensor that is being conducted through the copper foil that covers the hand element of the sculpture. This not only allows for a more seamless interaction but also helps to convey the themes explored in the piece with the addition of the copper covered hand. In addition to these primary changes, minor adjustments were made such as editing the visuals of the terrain produced from the processing code as well as changing the color of the LEDs being used.
