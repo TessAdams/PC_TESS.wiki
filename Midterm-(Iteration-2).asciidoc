@@ -2,11 +2,9 @@ CODE: https://github.com/TessAdams/PC_TESS/tree/master/MidtermArduino2[Arduino] 
 
 VIDEO: https://www.youtube.com/watch?v=cvexec437oY[Here]
 
-PHOTOS: image::https://ibb.co/fVWjzn[1]
- image::https://ibb.co/ga4ts7[2]
- image::https://ibb.co/in5Ben[3]
-image::https://ibb.co/ihX2kS[4] 
-image::https://ibb.co/cjjF5S[5] 
+PHOTOS: 
+
+
 
 
 Touch is a sensation/action crucial to the well being of all individuals yet very much neglected in today's day of age. Spending so much time on computers and smart devices most of us more frequently touch screens, keyboards, mice, etc than the skin of other human beings. While technology aims to augment many of our senses, the sensation of touch is forgotten.
