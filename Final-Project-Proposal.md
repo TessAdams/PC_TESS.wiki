@@ -1,3 +1,9 @@
+
+![](https://image.ibb.co/hFArMc/Screenshot_2018_04_05_13_59_06.png)
+![](https://image.ibb.co/bvmnux/Screenshot_2018_04_05_13_59_18.png)
+
+
+
 FINAL PROJECT PROPOSAL
 
 
@@ -10,9 +16,6 @@ For this project I would like transform everyday, consumer objects we take for g
 The overall display will be in an enclosed, dark box or container where only one individual at a time can view the objects making the reaction more personal. The container may also be covered in sheets of acetate with designs printed on the surface. 
 
 I am also considering using audio in this project but am not committed to the idea.
-
-SKETCH:
-
 
 Hardware/Materials: 
 
