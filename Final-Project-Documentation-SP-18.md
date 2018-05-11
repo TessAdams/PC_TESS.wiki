@@ -1,3 +1,5 @@
+OBJECT
+
 DIRECTIONS: Object invites the participant to control the the 4 main LED panels with his/her presence. As motion is detected, a timed light configuration performs a pattern while no motion results in the 4 panels remaining on.
 
 CODE: [OBJECT](https://github.com/TessAdams/PC_TESS/blob/master/Object-PC-Final/Object-PC-Final.ino)
