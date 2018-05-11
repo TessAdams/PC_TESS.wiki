@@ -14,7 +14,7 @@ DESCRIPTION:
 
 OBJECT is a study of materials and interactive design that re-contextualizes the display case that showcases the consumer goods seen in luxury stores. 
 
-> "Kipple is useless objects, like junk mail or match folders after you use the last match or gum wrappers or yesterday's hameopape. When nobody's around, kipple reproduces itself ... the entire universe is moving towards a final state of total, absolute kipplesation.”  -Do Androids Dream of Electric Sheep
+> "Kipple is useless objects, like junk mail or match folders after you use the last match or gum wrappers or yesterday's hameopape. When nobody's around, kipple reproduces itself ... the entire universe is moving towards a final state of total, absolute kipplesation.”  -_Do Androids Dream of Electric Sheep?_, Phillip K Dick
 
 The initial inspiration for the project came from contemplating the relationship individuals as well as contemporary western culture as a whole have with the objects that surround us. The relationship we have with these objects is one of consume and discard. While the glamorization of objects is at it’s prime, there is an underlying bitterness to the wanting of objects.
 
