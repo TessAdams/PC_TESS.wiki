@@ -12,7 +12,7 @@ PHOTOS:
 
 DESCRIPTION: 
 
-OBJECT is a study of materials and interactive design that re-contextualizes the display case that showcases the consumer goods seen in luxury stores. Object consists of a rectangular piece of frosted plastic illuminated by 16 LEDs fading in and out while 4 LED panels emerge from a smaller rectangular sheet of fake grass. The 4 LED panels in the center perform a light configuration when an individual is detected to be in it’s presence. 
+OBJECT is a study of materials and interactive design that re-contextualizes the display case that showcases the consumer goods seen in luxury stores. 
 
 > "Kipple is useless objects, like junk mail or match folders after you use the last match or gum wrappers or yesterday's hameopape. When nobody's around, kipple reproduces itself ... the entire universe is moving towards a final state of total, absolute kipplesation.”  -Do Androids Dream of Electric Sheep
 
